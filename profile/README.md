@@ -11,6 +11,6 @@
 
 覺得好用，按顆 ⭐ 就是對我們最大的支持。
 
-☕ 支持我們：[Portaly](https://portaly.cc/DataTi)（台灣）・[PayPal](https://paypal.me/datatidev)（International）
+☕ 支持我們：[Portaly](https://portaly.cc/DataTi/support)（台灣）・[PayPal](https://paypal.me/datatidev)（International）
 
 🌐 [hq.datati.dev](https://hq.datati.dev)
