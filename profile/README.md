@@ -8,6 +8,7 @@
 |---|---|
 | 🧹 win-slim | 一鍵精簡 Win11，AI 工具不會被誤刪（即將上架） |
 | 🔍 [Claude 桌面版掃描檢查](https://github.com/datati-dev/claude-desktop-scan) | 看看你的電腦是不是還在跑那個掃描模組 |
+| 📺 [TV Wall 電視資訊牆](https://github.com/datati-dev/tv-wall) | Google TV／小米電視的深色首頁，手機掃 QR 換桌布 |
 
 覺得好用，按顆 ⭐ 就是對我們最大的支持。
 
